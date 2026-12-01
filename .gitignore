@@ -1,0 +1,4 @@
+node_modules/
+
+# Puzzle inputs stay local: Advent of Code asks that they not be redistributed.
+years/*/inputs/

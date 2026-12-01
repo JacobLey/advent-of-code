@@ -1,0 +1,14 @@
+{
+  "name": "@aoc/lib",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "devDependencies": {
+    "@leyman/eslint-config": "^0.6.0"
+  }
+}

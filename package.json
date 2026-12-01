@@ -1,0 +1,25 @@
+{
+  "name": "advent-of-code",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.15.0",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "aoc": "aoc",
+    "check": "pnpm typecheck && pnpm lint && biome format .",
+    "format": "biome format --write .",
+    "lint": "eslint .",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@aoc/cli": "workspace:*",
+    "@biomejs/biome": "^2.6.4",
+    "@leyman/configs": "^0.3.0",
+    "@leyman/eslint-config": "^0.6.0",
+    "@types/node": "^24.19.2",
+    "eslint": "^10.14.0",
+    "typescript": "^6.0.3"
+  }
+}

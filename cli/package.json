@@ -1,0 +1,17 @@
+{
+  "name": "@aoc/cli",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "bin": {
+    "aoc": "./src/cli.ts"
+  },
+  "exports": {
+    "./solution": "./src/solution.ts"
+  },
+  "devDependencies": {
+    "@leyman/eslint-config": "^0.6.0"
+  }
+}

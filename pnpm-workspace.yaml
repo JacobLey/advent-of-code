@@ -1,0 +1,12 @@
+packages:
+  - cli
+  - lib
+  - years/*
+
+peerDependencyRules:
+  allowedVersions:
+    # No release declares ESLint 10 yet, but they run on it (`@leyman/eslint-config` adapts eslint-plugin-react's rules).
+    # @drop-when released https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
+    eslint-plugin-jsx-a11y>eslint: '10'
+    # @drop-when released https://github.com/jsx-eslint/eslint-plugin-react/pull/4022
+    eslint-plugin-react>eslint: '10'
