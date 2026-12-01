@@ -74,11 +74,11 @@ export const run = async (args: readonly string[]): Promise<string[]> => {
     const input = await readFile(inputFile, 'utf8');
 
     const partNumbers = part === undefined ? PARTS : [part];
-    return [
-        `${year} day ${Number(day)} (${display(inputFile)})`,
-        ...partNumbers.map(partNumber => {
-            const answer = solution[partNumber](input);
+    const answers = await Promise.all(
+        partNumbers.map(async partNumber => {
+            const answer = await solution[partNumber](input);
             return `Part ${partNumber}: ${answer === NOT_DONE ? 'NOT DONE YET' : String(answer)}`;
-        }),
-    ];
+        })
+    );
+    return [`${year} day ${Number(day)} (${display(inputFile)})`, ...answers];
 };
