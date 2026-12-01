@@ -16,11 +16,7 @@
         "biomejs.biome",
         "dbaeumer.vscode-eslint",
         "yoavbls.pretty-ts-errors"
-      ],
-      "settings": {
-        "editor.defaultFormatter": "biomejs.biome",
-        "typescript.tsdk": "node_modules/typescript/lib"
-      }
+      ]
     }
   }
 }
