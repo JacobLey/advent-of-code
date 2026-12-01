@@ -15,8 +15,10 @@ directly, so there is no build step.
 
 ## Running
 
+Open the folder in its devcontainer (Node.js and pnpm, with `pnpm install` already run and `aoc` on PATH), or
+install Node.js 24.15+ and pnpm yourself and run `pnpm install`.
+
 ```sh
-pnpm install
 pnpm aoc run --year 2026 --day 1                    # both parts, on inputs/01/input.txt
 pnpm aoc run --year 2026 --day 1 --input example    # on inputs/01/example.txt
 pnpm aoc run --year 2026 --day 1 --part 2           # one part
@@ -24,7 +26,7 @@ pnpm aoc new --year 2027                            # a new year: its package an
 pnpm aoc new --year 2027 --day 13                   # one more day
 ```
 
-`pnpm -s aoc ...` leaves out pnpm's own lines.
+In the devcontainer `aoc ...` works on its own; elsewhere, `pnpm -s aoc ...` leaves out pnpm's own lines.
 
 ## Checks
 
