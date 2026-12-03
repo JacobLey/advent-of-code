@@ -5,4 +5,4 @@ Usage:
 
 Add input/example files to `2026/inputs/NN/<filename>`
 
-For example `2026/inputs/NN/input.txt`.
+For example `2026/inputs/02/input.txt`.

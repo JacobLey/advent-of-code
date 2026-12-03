@@ -208,6 +208,12 @@ importers:
       '@aoc/lib':
         specifier: workspace:*
         version: link:../../lib
+      juniper:
+        specifier: ^2.9.0
+        version: 2.9.0(eslint@10.16.0)
+      juniper-validator:
+        specifier: ^0.7.0
+        version: 0.7.0(juniper@2.9.0(eslint@10.16.0))
     devDependencies:
       '@leyman/eslint-config':
         specifier: ^0.6.0
@@ -492,6 +498,9 @@ packages:
   '@sonarsource/analyzer-commons-configurations@2.31.0-5284':
     resolution: {integrity: sha512-ruk3blMs9BE9RNSp9LPpWZAIjxJmq4Cp00E3cELIHz7Kym3WxdWGRlKOMYLRQ5tJg/de7jN5AtEElY3bGIfTcw==}
 
+  '@standard-schema/spec@1.1.0':
+    resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
+
   '@stylistic/eslint-plugin@5.10.0':
     resolution: {integrity: sha512-nPK52ZHvot8Ju/0A4ucSX1dcPV2/1clx0kLcH5wDmrE4naKso7TUC/voUyU1O9OTKTrR6MYip6LP0ogEMQ9jPQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
@@ -704,6 +713,14 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
+  ajv-formats@3.0.1:
+    resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
+    peerDependencies:
+      ajv: ^8.0.0
+    peerDependenciesMeta:
+      ajv:
+        optional: true
+
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
@@ -886,6 +903,10 @@ packages:
 
   deep-is@0.1.4:
     resolution: {integrity: sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ==}
+
+  default-import@3.1.3:
+    resolution: {integrity: sha512-nXoMUAWtdJ/dTFl9qw8hGsCUZTv+P25Ub0TjNopyTD1aOIwQpyUHUWZMU3nFw6TFjrWzvIrmMB0fauRkDPm0iQ==}
+    engines: {node: '>=22.12.0'}
 
   define-data-property@1.1.4:
     resolution: {integrity: sha512-rBMvIzlpA8v6E+SJZoo++HAYqsLrkg7MSfIinMPFhmkorw7X+dOXVJQs+QT69zGkzMyfDnIMN2Wid1+NbL3T+A==}
@@ -1471,6 +1492,21 @@ packages:
     resolution: {integrity: sha512-ZZow9HBI5O6EPgSJLUb8n2NKgmVWTwCvHGwFuJlMjvLFqlGG6pjirPhtdsseaLZjSibD8eegzmYpUZwoIlj2cQ==}
     engines: {node: '>=4.0'}
 
+  juniper-validator@0.7.0:
+    resolution: {integrity: sha512-ltczHMCI1ozSfeI+74iBEeXs9aJyIWkmW5egJk4FuBOXw86bfepfMWuQZOG9Mse8I7Sfhd3dLq7zNuntsuPdmA==}
+    engines: {node: '>=22.13.0'}
+    peerDependencies:
+      juniper: ^2.4.0
+
+  juniper@2.9.0:
+    resolution: {integrity: sha512-jz5nGryJiWnvZXD5z2RQmb4U8YrNEGvLmQY+YfrFCEQ/6feLkVwUld2enVI/Ges2XheGCeGUzosCuwGpUzW58w==}
+    engines: {node: '>=22.13.0'}
+    peerDependencies:
+      eslint: ^10.0.0
+    peerDependenciesMeta:
+      eslint:
+        optional: true
+
   keyv@5.6.0:
     resolution: {integrity: sha512-CYDD3SOtsHtyXeEORYRx2qBtpDJFjRTGXUtmNEMGyzYOKj1TE3tycdlho7kA1Ufx9OYWZzg52QFBGALTirzDSw==}
 
@@ -1691,6 +1727,10 @@ packages:
 
   prop-types@15.8.1:
     resolution: {integrity: sha512-oj87CgZICdulUohogVAR7AjlC0327U4el4L6eAvOqCeudMDVU0NThNaV+b9Df4dXgSP1gXMTnPdhfe/2qDH5cg==}
+
+  punycode-esm@2.1.2:
+    resolution: {integrity: sha512-yJjD24hQXf92/Nf+uszdkhwBj0/p45oNgzka2j50llJ8B5oRayMdxS6vYssJgAAwBu+W2CL2AyGdNoXxMRlRcA==}
+    engines: {node: '>=22.12.0'}
 
   punycode@2.3.1:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
@@ -2276,6 +2316,8 @@ snapshots:
 
   '@sonarsource/analyzer-commons-configurations@2.31.0-5284': {}
 
+  '@standard-schema/spec@1.1.0': {}
+
   '@stylistic/eslint-plugin@5.10.0(eslint@10.16.0)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0)
@@ -2463,6 +2505,10 @@ snapshots:
       acorn: 8.19.0
 
   acorn@8.19.0: {}
+
+  ajv-formats@3.0.1:
+    dependencies:
+      ajv: 8.20.0
 
   ajv@6.15.0:
     dependencies:
@@ -2664,6 +2710,8 @@ snapshots:
       character-entities: 2.0.2
 
   deep-is@0.1.4: {}
+
+  default-import@3.1.3: {}
 
   define-data-property@1.1.4:
     dependencies:
@@ -3419,6 +3467,22 @@ snapshots:
       object.assign: 4.1.7
       object.values: 1.2.1
 
+  juniper-validator@0.7.0(juniper@2.9.0(eslint@10.16.0)):
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      ajv: 8.20.0
+      ajv-formats: 3.0.1
+      default-import: 3.1.3
+      juniper: 2.9.0(eslint@10.16.0)
+      punycode-esm: 2.1.2
+
+  juniper@2.9.0(eslint@10.16.0):
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      escape-string-regexp: 5.0.0
+    optionalDependencies:
+      eslint: 10.16.0
+
   keyv@5.6.0:
     dependencies:
       '@keyv/serialize': 1.1.1
@@ -3707,6 +3771,8 @@ snapshots:
       loose-envify: 1.4.0
       object-assign: 4.1.1
       react-is: 16.13.1
+
+  punycode-esm@2.1.2: {}
 
   punycode@2.3.1: {}
 
