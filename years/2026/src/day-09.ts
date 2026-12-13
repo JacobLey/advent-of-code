@@ -222,7 +222,6 @@ const computeCost = (matrix: Traces[][]): number => {
 const applyNaiveUpdate = (matrix: Traces[][]): number => {
     let updates = 0;
     for (const [y, row] of matrix.entries()) {
-        // eslint-disable-next-line sonarjs/too-many-break-or-continue-in-loop -- Easier
         for (const [x, trace] of row.entries()) {
             if (trace.char !== '.') {
                 continue;
@@ -524,7 +523,6 @@ export const part2: Part = (input: string) => {
             distinctLoopsByCoords.getOrInsertComputed(coords.x, () => new Map()).set(coords.y, sym);
         };
         for (const [y, row] of mutatedMatrix.entries()) {
-            // eslint-disable-next-line sonarjs/too-many-break-or-continue-in-loop -- its easier
             for (const x of row.keys()) {
                 if (distinctLoopsByCoords.get(x)?.has(y) ?? false) {
                     continue;
@@ -559,7 +557,6 @@ export const part2: Part = (input: string) => {
         }
 
         for (const [y, row] of mutatedMatrix.entries()) {
-            // eslint-disable-next-line sonarjs/too-many-break-or-continue-in-loop -- its easier
             for (const [x, trace] of row.entries()) {
                 if (trace.char !== '.') {
                     continue;

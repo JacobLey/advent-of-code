@@ -7,6 +7,8 @@ export default [
         rules: {
             // Puzzles are full of one-off numbers: naming each adds nothing
             '@typescript-eslint/no-magic-numbers': 'off',
+            // A grid walk skips cells with `continue` far more readably than it nests conditions
+            'sonarjs/too-many-break-or-continue-in-loop': 'off',
         },
     },
 ];
