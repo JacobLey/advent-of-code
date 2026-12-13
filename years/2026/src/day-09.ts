@@ -180,7 +180,6 @@ const parseMatrix = (input: string): Traces[][] =>
         );
 
 const getTraceCost = (char: Chars): number | null => {
-    // eslint-disable-next-line @typescript-eslint/switch-exhaustiveness-check -- annoying
     switch (char) {
         case '|': {
             return 2;

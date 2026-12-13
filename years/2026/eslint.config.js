@@ -11,4 +11,14 @@ export default [
             'sonarjs/too-many-break-or-continue-in-loop': 'off',
         },
     },
+    {
+        files: ['**/*.ts'],
+        rules: {
+            // A puzzle often handles a few values of a union and lets `default` take the rest
+            '@typescript-eslint/switch-exhaustiveness-check': [
+                'error',
+                { considerDefaultExhaustiveForUnions: true },
+            ],
+        },
+    },
 ];
