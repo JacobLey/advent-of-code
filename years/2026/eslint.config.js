@@ -9,6 +9,8 @@ export default [
             '@typescript-eslint/no-magic-numbers': 'off',
             // A grid walk skips cells with `continue` far more readably than it nests conditions
             'sonarjs/too-many-break-or-continue-in-loop': 'off',
+            // A loop body wrapped in its condition often reads more directly than an inverted early `continue`
+            'unicorn/prefer-continue': 'off',
         },
     },
     {

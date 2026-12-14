@@ -88,7 +88,6 @@ const makeMatrixUpperTriangle = (rawMatrix: number[][]): number[][] => {
         // Find the largest absolute value in col, and swap rows
         for (let rowJ = pivotRowIndex; rowJ < totalRows; ++rowJ) {
             const valInSpot = Math.abs(matrix[rowJ]![variableToSolveCol]!);
-            // eslint-disable-next-line unicorn/prefer-continue -- shut up
             if (valInSpot > maxValInCol) {
                 maxValInCol = valInSpot;
                 if (pivotRowIndex !== rowJ) {
